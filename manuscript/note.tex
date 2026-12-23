@@ -1,0 +1,333 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Equality in He's bound for weighted stars in Lin's tree mixture problem},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Identifiability from random subtree lengths; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Equality in He's bound for weighted stars\\in Lin's tree mixture problem}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend Zixuan He's answer (3 December 2026, \cite[Theorems~2--3]{he})
+to Lin's open question on tree mixtures
+\cite[\S6.1(4), p.~27]{lin} (arXiv:2612.02091v1) by characterizing
+equality in the bound for weighted stars.
+For $n\ge3$ leaves and $m\ge2n-1$ allowed lengths, the observation
+kernel has dimension $\binom{m-n+1}{n}$ exactly when the lengths form
+an arithmetic progression. We bound the dimension by counting profiles
+that admit alternative splits of every pair sum. On progressions,
+an adaptation of Lin's parity exchange gives a basis.
+\end{abstract}
+
+\section{What the first pair hides}
+
+Lin \cite[\S6.1(4), p.~27]{lin} asks, ``Which classes of trees have the
+property that different distributions of trees always produce different
+length-sequence distributions?'' For stars with $n$ leaves, He
+\cite[Theorems~2--3 and Corollary~4, pp.~3--6]{he} proved that
+$2n-2$ allowed lengths always give identifiability and that arithmetic
+progressions of $2n-1$ lengths admit collisions. We show that every
+collision at this first possible size requires an arithmetic progression.
+More generally, we determine all palettes that maximize the dimension
+of the observation kernel.
+
+Evans and Lanoue \cite[Theorem~1.3, pp.~6--7, and Question~7.1, p.~29]{el}
+distinguish recovering a fixed star from recovering a distribution of trees.
+Lin's magic square \cite[Theorem~5.7(b), pp.~22--23]{lin} gives two
+indistinguishable distributions on tripods in general position using nine
+lengths. Allowing repeated lengths within a star, Zixuan He gives a
+collision on five lengths \cite[Example~5, p.~7]{he}.
+
+Fix a palette $A=\{a_0<\cdots<a_{m-1}\}$ of positive lengths. A star
+consists of one centre and $n\ge3$ leaves joined to it by single edges.
+Its \emph{profile} is the sorted list $c=(c_0,\ldots,c_{n-1})$ of indices
+of its lengths in $A$, with repetitions. The centre is the unique vertex
+of degree $n$, so two stars are isomorphic by a length-preserving map
+exactly when their profiles agree.
+
+As in Evans and Lanoue \cite[Question~1.1, p.~5]{el} and Lin
+\cite[\S1.1, p.~3]{lin}, sample the leaves uniformly without replacement.
+Let $X_1,\ldots,X_n$ be the pendant lengths in sampling order. Write $W_k$ for the total length of the smallest subtree
+containing the first $k$ leaves. Each
+pair of leaves is joined through the centre, so the first $k\ge2$ leaves
+span precisely their $k$ edges. Thus $W_k=X_1+\cdots+X_k$. Taking
+successive differences turns $(W_2,\ldots,W_n)$ bijectively into
+\[
+   (W_2,W_3-W_2,\ldots,W_n-W_{n-1})
+     =(X_1+X_2,X_3,\ldots,X_n).
+   \tag{1}
+\]
+We call the last $n-2$ entries the tail. Only the split of the sum
+$X_1+X_2$ remains unknown. He uses this reduction in \cite[eq.~(1), p.~2]{he}.
+Lin's star construction \cite[Proposition~3.1, p.~8]{lin} allows any
+positive split. Here both summands must belong to $A$.
+
+\newpage
+\section{How many mixtures can agree?}
+
+\begin{theorem}\label{thm:main}
+Let $n\ge3$ and let $A$ consist of $m\ge1$ distinct positive lengths.
+For each multiset $c$ of $n$ lengths from $A$, let $L_c$ be the joint law
+of the subtree lengths spanned by the first $k$ leaves, $2\le k\le n$,
+of the star with those lengths in a uniform random order of its leaves.
+On real masses $\mu$ on these multisets define
+$T_A\mu=\sum_c\mu(c)L_c$. Then
+\[
+ \dim\ker T_A\ \le\
+ D(n,m):=\begin{cases}
+ 0 & m\le 2n-2,\\
+ \binom{m-n+1}{n} & m\ge 2n-1 .
+ \end{cases}
+\]
+For $m\ge 2n-1$, equality holds if and only if $A$ is an arithmetic
+progression. Hence every
+palette of size at most $2n-2$ identifies arbitrary signed masses,
+and on an arithmetic progression the map on probability distributions
+is injective exactly when $m\le 2n-2$. At $m=2n-1$ every
+palette other than an arithmetic progression identifies signed masses.
+\end{theorem}
+
+The bound and its attainment are due to He \cite[Theorems~2--3]{he}.
+The coordinates in \cite[eq.~(2), p.~3]{he} are masses of ordered words. Dividing each multiset
+mass equally among its distinct words gives those coordinates, since
+permuting equal leaves gives the same number of orders for each word.
+This invertible change preserves nullity. We refine He's elimination
+argument and prove the converse.
+
+\begin{proof}
+Number the lengths $a_0<\cdots<a_{m-1}$. Use He's energy
+\cite[eqs.~(4)--(5), p.~4]{he}, the sum of the squared lengths.
+Take a nonzero mass in the kernel. For any profile in its support, pick
+any two entries as the first pair and order the remaining leaves.
+The resulting atom has probability at least $1/n!$ under this profile.
+Cancellation requires a different supported profile with the same tail
+and another split of the pair sum.
+
+\smallskip
+\noindent\emph{Two tests for a profile of maximal energy.}
+Choose a profile $c$ of maximal energy in the support.
+Two different unordered pairs of equal sum have strictly nested
+intervals. The wider pair has greater energy, since
+$2(x^2+y^2)=(x+y)^2+(x-y)^2$. This gives the first of two necessary conditions.
+\begin{enumerate}
+\item Every pair in $c$ has a split of the same sum into two palette
+values strictly between its endpoints, possibly equal to each other.
+\item Whenever $j,j+2,j+4$ occur in $c$, the five palette values
+from $a_j$ to $a_{j+4}$ are equally spaced.
+\end{enumerate}
+To prove the second test, apply the first to $j,j+2$ and $j+2,j+4$.
+The intermediate values must be midpoints. After translation the
+five values are $0,d,2d,2d+e,2d+2e$ for $d,e>0$. By reflection we
+can suppose $d\le e$. Such coordinate changes preserve energy comparisons
+at fixed total length.
+
+Write $L=2d+2e$ and keep all other entries fixed. In $(0,2d,L)$
+the first pair has only one interior split, so $(d,d,L)$ occurs in
+the support. Keep one $d$ fixed and split $d+L$ differently.
+An exterior split has smaller entry at most zero, since $0,d$ are
+consecutive. Its energy together with the retained $d$ is at least
+$d^2+(d+L)^2>4d^2+L^2$, contradicting maximality of the original
+profile. Interior splits use only $2d,2d+e$. If $d<e$ then
+\[
+           4d+e<d+L=3d+2e<4d+2e,
+\]
+which excludes all three possible sums. Thus $d=e$.
+
+Let $B$ be the set of profiles passing both tests. Restriction to $B$
+is injective on the kernel, since every nonzero kernel vector has a
+maximal profile there. The first test forces consecutive indices in
+the sorted list to differ by at least two. Call such profiles separated.
+Subtracting $i$ from the $i$th index $c_i$ gives a bijection with lists
+\[
+    0\le b_0<\cdots<b_{n-1}\le m-n,\qquad c_i=i+b_i.
+\]
+There are $D(n,m)$ such lists, with none if $m<2n-1$. We obtain
+\[
+          \dim\ker T_A\le |B|\le D(n,m).                         \tag{2}
+\]
+
+\smallskip
+\noindent\emph{Necessity of equal spacing.}
+At equality with $D(n,m)>0$, every separated profile passes both tests.
+For $m\ge2n$ any $j,j+2$ can be included in such a profile by using
+indices of the same parity as $j$, since there are at least $n$ of them.
+Thus $a_{j+1}$ is the midpoint for every such pair.
+For $m=2n-1$ the sole separated profile is $(0,2,\ldots,2n-2)$.
+The second test applied to each consecutive triple gives equal spacing
+on overlapping blocks of five values, hence throughout. In this case
+$D(n,m)=1$, so any failure of equal spacing gives zero kernel.
+For instance, when $n=3$ and $A=\{1,2,3,5,7\}$, the sole separated
+triple $(1,3,7)$ of lengths passes the first test
+($1+7=3+5$) but fails the second.
+
+\smallskip
+\noindent\emph{Matching relations on an arithmetic progression.}
+Write $a_j=a_0+jd$ with $d>0$. Zixuan He
+\cite[Theorem~3, pp.~5--6]{he} describes the kernel by symmetric
+polynomials divisible by the squared Vandermonde, using the diagonal
+vanishing condition of Feigin, Jimbo, Miwa and Mukhin
+\cite[\S2.2, eq.~(2.11), and \S4.1, Theorem~4.2]{f} at $k=1$, $r=2$.
+We give a direct basis by adapting Lin's exchange
+\cite[Theorem~5.7(a), pp.~22--23, and Remark~C.2, p.~33]{lin}.
+For each list $b$ in the count above and each permutation $\pi$ of $0,\ldots,n-1$,
+give leaf $i$ the index $i+b_{\pi(i)}$. These indices lie between
+$0$ and $n-1+(m-n)=m-1$. Denote their sorted profile by $c(\pi)$ and
+form the signed mass
+\[
+        v_b=\sum_{\pi}\operatorname{sgn}(\pi)\,\delta_{c(\pi)},
+\]
+where $\delta_c$ is unit mass at $c$. Fix a leaf order beginning with
+$p,q$. Interchanging $\pi(p)$ and $\pi(q)$ reverses the sign and
+preserves the first sum
+\[
+              2a_0+d\big(p+q+b_{\pi(p)}+b_{\pi(q)}\big)
+\]
+as well as the tail. This involution cancels the contributions for each
+order. Averaging over orders gives $T_Av_b=0$, since sorting simply
+relabels the leaves.
+
+To see independence, order profiles by $Q(c)=\sum_i c_i^2$. In $v_b$
+the unique term of largest $Q$ comes from the identity permutation.
+Indeed, exchanging an inversion $i<j$ with $\pi(i)>\pi(j)$ increases
+$Q$ by
+\[
+               2(j-i)(b_{\pi(i)}-b_{\pi(j)})>0 .
+\]
+Successive adjacent exchanges sort the permutation. Thus the largest
+term has coefficient $+1$ and profile $(i+b_i)_{i=0}^{n-1}$, distinct
+for each $b$. In any nonempty linear combination with nonzero coefficients,
+choose a summand with maximal leading $Q$. No other summand can cancel
+its leading profile, even in a tie. These $D(n,m)$ vectors form a basis
+by the upper bound. Each vector lies at one total length, since the
+index sum is $\sum_i(i+b_i)$. Grouping the basis by this sum therefore
+also gives bases at fixed total length, as the laws for different totals
+are separated by $W_n$ \cite[Theorem~3]{he}.
+
+When $m\ge 2n-1$, take $b_i=i$. The uniform even and odd permutations
+give probability distributions on profiles whose difference is
+$2v_b/n!$, since each parity has $n!/2$ elements. This difference is
+nonzero and lies in the kernel, proving the asserted failure of
+identifiability.
+\end{proof}
+
+\paragraph{The first collision.}
+For three leaves and lengths $1,2,3,4,5$, we recover He's
+Example~5 \cite[p.~7]{he}. The parity distributions
+from $b=(0,1,2)$ have the following triples of actual lengths.
+\[
+\begin{array}{c@{\qquad}ccc}
+\toprule
+\text{Even}&(1,3,5)&(2,3,4)&(2,3,4)\\
+\text{Odd}&(2,2,5)&(1,4,4)&(3,3,3)\\
+\bottomrule
+\end{array}
+\]
+Every triple sums to nine. Each row contains the same multiset of nine
+entries, so the last sampled length $X_3$ has the same law in both
+mixtures. The observed pair is $(9-X_3,9)$, as in Lin's tripod argument
+\cite[p.~23]{lin} with total length nine in place of fifteen.
+The repeated even triple has mass $2/3$.
+
+\section{What can be read from one sequence?}
+
+Lin \cite[\S6.1(4), p.~27]{lin} also asks, ``Can other properties readable
+from a single sequence help establish such results?'' See also Evans and Lanoue \cite[Question~7.3, p.~29]{el}.
+
+\begin{corollary}
+For mixtures of stars with $n\ge3$ leaves and positive pendant lengths
+in a fixed finite set, let $W_k$ be the length spanned by the first
+$k$ leaves in a uniform random order. The joint law of $W_n$ and
+the multiset of increments $W_k-W_{k-1}$ for $3\le k\le n$ determines
+the law of $(W_2,\ldots,W_n)$. If all unordered pairs of allowed lengths,
+including repeats, have different sums, one such statistic determines
+the sampled star up to isomorphism. The means alone satisfy
+$\mathbb E W_k=k\,\mathbb E W_n/n$ for $2\le k\le n$.
+\end{corollary}
+\begin{proof}
+Subtract the sum of the multiset from the total to recover $W_2$.
+By symmetry of the last $n-2$ positions, each distinct ordering of the
+multiset is conditionally equally likely, even after mixing. Cumulative
+addition restores the sequence. As He observes \cite[p.~5]{he}, under the pair-sum hypothesis $W_2$
+also specifies both missing lengths.
+Each arm contributes with probability $k/n$, giving the means by
+linearity. This specializes the rarefaction formula of Nipperess and
+Matsen \cite[eq.~(5), p.~6]{nm}, cf.\ Lin \cite[eq.~(3), p.~9]{lin}.
+\end{proof}
+
+\begin{corollary}[Fixed stars, cf.\ {\cite[\S6.1(3), p.~27]{lin}}]
+For a star with $n\ge3$ leaves, the set of subtree-length sequences over
+all leaf orders determines its multiset of positive pendant lengths.
+\end{corollary}
+\begin{proof}
+A least first sum leaves the largest $n-2$ arms in the tail
+and a greatest first sum leaves the smallest $n-2$. Sorting both
+tails gives all positions for $n\ge4$. For $n=3$ subtract the two
+extreme lengths from the total to obtain the middle one.
+\end{proof}
+
+\begingroup
+\raggedright
+\paragraph{Formal statements.}
+For $n=r+2$, \texttt{law\_injective} in
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Steiner/LinWeightedStarKernel.lean}{\mbox{LinWeightedStarKernel.lean}}
+proves signed injectivity for (1) for $m\le2n-2$.
+In \href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Steiner/LinWeightedStarSpans.lean}{LinWeightedStarSpans.lean},
+\texttt{weightedIso\_iff\_sortProfile\_eq} classifies the stars,
+\texttt{spanSequence\_eq\_cumulative} identifies the graph spans with
+the partial sums, \texttt{spanLaw\_eq\_iff} shows that two span laws
+agree exactly when the laws in (1) agree, and \texttt{spanLaw\_injective} gives signed injectivity
+for the joint sequence. In
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Steiner/LinWeightedStarConverse.lean}{LinWeightedStarConverse.lean},
+\par\noindent\texttt{spanLaw\_probability\_injective\_iff\_of\_affine}
+gives the exact probability threshold for a positive step. The dimension bounds (2), basis,
+equality characterization and both corollaries have written proofs.
+\texttt{check.py} gives finite rank checks.
+\par\endgroup
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{el} Steven N. Evans and Daniel Lanoue,
+\emph{Recovering a tree from the lengths of subtrees spanned by a randomly chosen
+sequence of leaves}, Advances in Applied Mathematics \textbf{96} (2018),
+39--75. \href{https://doi.org/10.1016/j.aam.2018.01.001}{doi:10.1016/j.aam.2018.01.001}.
+Locators refer to \href{https://arxiv.org/pdf/1506.01091v1}{arXiv:1506.01091v1}.
+\bibitem{f} B. Feigin, M. Jimbo, T. Miwa and E. Mukhin,
+\emph{A differential ideal of symmetric polynomials spanned by Jack
+polynomials at $\beta=-(r-1)/(k+1)$},
+\href{https://arxiv.org/pdf/math/0112127v1}{arXiv:math/0112127v1} (2001).
+\bibitem{he} Zixuan He,
+\emph{Identifying Weighted-Tree Mixtures from Random Subtree Lengths},
+\href{https://worldresearchstate.com/research/papers/WRS-P002715/v/1/}{WRS-P002715, version 1}
+(3 December 2026).
+\bibitem{lin} Fangyuan Lin, \emph{What random subtree lengths reveal about trees},
+\href{https://arxiv.org/pdf/2612.02091v1}{arXiv:2612.02091v1} (2026).
+\bibitem{nm} David A. Nipperess and Frederick A. Matsen IV,
+\emph{The mean and variance of phylogenetic diversity under rarefaction},
+\href{https://doi.org/10.1111/2041-210X.12042}{Methods Ecol. Evol. \textbf{4}
+(2013), 566--572}. Locator in
+\href{https://arxiv.org/pdf/1208.6552v2}{arXiv:1208.6552v2}.
+\end{thebibliography}\endgroup
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

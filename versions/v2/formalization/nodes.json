@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:lin-2026-weighted-star-mixtures:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Steiner/LinWeightedStarConverse.lean"
+      },
+      "lineage": "collected:lin-2026-weighted-star-mixtures:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lin-2026-weighted-star-mixtures",
+      "scope": "in_scope",
+      "statement": "Let $n\\ge3$ and let $A$ consist of $m\\ge1$ distinct positive lengths.\nFor each multiset $c$ of $n$ lengths from $A$, let $L_c$ be the joint law\nof the subtree lengths spanned by the first $k$ leaves, $2\\le k\\le n$,\nof the star with those lengths in a uniform random order of its leaves.\nOn real masses $\\mu$ on these multisets define\n$T_A\\mu=\\sum_c\\mu(c)L_c$. Then\n\\[\n \\dim\\ker T_A\\ \\le\\\n D(n,m):=\\begin{cases}\n 0 & m\\le 2n-2,\\\\\n \\binom{m-n+1}{n} & m\\ge 2n-1 .\n \\end{cases}\n\\]\nFor $m\\ge 2n-1$, equality holds if and only if $A$ is an arithmetic\nprogression. Hence every\npalette of size at most $2n-2$ identifies arbitrary signed masses,\nand on an arithmetic progression the map on probability distributions\nis injective exactly when $m\\le 2n-2$. At $m=2n-1$ every\npalette other than an arithmetic progression identifies signed masses.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Equality in He's bound for weighted stars in Lin's tree mixture problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "lin-2026-weighted-star-mixtures"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:lin-2026-weighted-star-mixtures:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Steiner/LinWeightedStarConverse.lean"
+      },
+      "lineage": "collected:lin-2026-weighted-star-mixtures:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lin-2026-weighted-star-mixtures",
+      "scope": "in_scope",
+      "statement": "For mixtures of stars with $n\\ge3$ leaves and positive pendant lengths\nin a fixed finite set, let $W_k$ be the length spanned by the first\n$k$ leaves in a uniform random order. The joint law of $W_n$ and\nthe multiset of increments $W_k-W_{k-1}$ for $3\\le k\\le n$ determines\nthe law of $(W_2,\\ldots,W_n)$. If all unordered pairs of allowed lengths,\nincluding repeats, have different sums, one such statistic determines\nthe sampled star up to isomorphism. The means alone satisfy\n$\\mathbb E W_k=k\\,\\mathbb E W_n/n$ for $2\\le k\\le n$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Equality in He's bound for weighted stars in Lin's tree mixture problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "lin-2026-weighted-star-mixtures"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:lin-2026-weighted-star-mixtures:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Steiner/LinWeightedStarConverse.lean"
+      },
+      "lineage": "collected:lin-2026-weighted-star-mixtures:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lin-2026-weighted-star-mixtures",
+      "scope": "in_scope",
+      "statement": "For a star with $n\\ge3$ leaves, the set of subtree-length sequences over\nall leaf orders determines its multiset of positive pendant lengths.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Equality in He's bound for weighted stars in Lin's tree mixture problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "lin-2026-weighted-star-mixtures"
+    }
+  ]
+}

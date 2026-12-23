@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 74229,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "fc2e6b5c6ba871cdacf42adae1862f7a1cbaabe6ed6de5c0e4b8c483f9fec3a2",
+      "sha256": "fc2e6b5c6ba871cdacf42adae1862f7a1cbaabe6ed6de5c0e4b8c483f9fec3a2"
+    },
+    "source": {
+      "bytes": 9502,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "2ea9acdf1598c862792a80ad754f765e0b343051f47b474c87d54b0181c49370",
+      "sha256": "2ea9acdf1598c862792a80ad754f765e0b343051f47b474c87d54b0181c49370"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Zixuan He’s answer (3 December 2026, Theorems 2–3 of WRS-P002715, version 1) to Lin’s open question on tree mixtures (arXiv:2612.02091v1, §6.1(4), p. 27) by characterizing equality in the bound for weighted stars. For n ≥ 3 leaves and m ≥ 2n−1 allowed lengths, the observation kernel has dimension binomial(m−n+1,n) exactly when the lengths form an arithmetic progression. We bound the dimension by counting profiles that admit alternative splits of every pair sum. On progressions, an adaptation of Lin’s parity exchange gives a basis.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Steiner/LinWeightedStarConverse.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 74229,
+      "sha256": "fc2e6b5c6ba871cdacf42adae1862f7a1cbaabe6ed6de5c0e4b8c483f9fec3a2",
+      "url": "/api/v1/collected-papers/lin-2026-weighted-star-mixtures/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T12:59:13.713168728Z",
+    "record": "lin-2026-weighted-star-mixtures",
+    "repository_name": "10.5281-zenodo.25566495-equality-in-he-s-bound-for-weighted-stars-in-lin-s-tree-mixture-problem",
+    "source": {
+      "bytes": 9502,
+      "sha256": "2ea9acdf1598c862792a80ad754f765e0b343051f47b474c87d54b0181c49370",
+      "url": "/api/v1/collected-papers/lin-2026-weighted-star-mixtures/files/source?version=2"
+    },
+    "title": "Equality in He's bound for weighted stars in Lin's tree mixture problem",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T12:59:13.713168728Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "lin-2026-weighted-star-mixtures"
+  }
+}
